@@ -1,9 +1,9 @@
 #include <stdio.h>
-#include <unistd.h> // for sleep() function
+#include <unistd.h> 
 
 int main() {
-    int tank[10];      // each index = 10% of tank capacity
-    int capacity = 10; // 10 parts = 100%
+    int tank[10];     
+    int capacity = 10; 
     int i;
 
     printf("💧 Water Tank Level Simulation 💧\n");
@@ -16,9 +16,9 @@ int main() {
         printf("Tank Level: ");
         for (int j = 0; j < capacity; j++) {
             if (tank[j] == 1)
-                printf("█"); // filled part
+                printf("█"); 
             else
-                printf("░"); // empty part
+                printf("░"); 
         }
         printf("  %d%% full\n", (i + 1) * 10);
         sleep(1);
@@ -46,4 +46,5 @@ int main() {
     printf("\n🚫 Tank is EMPTY (0%%)\n");
     printf("---------------------------------\n");
     return 0;
+
 }
